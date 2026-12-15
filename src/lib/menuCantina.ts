@@ -653,13 +653,13 @@ const cantinaBebidas: MenuItem[] = [
   },
   {
     name: "Sufresh",
-    price: priceBRL(9),
+    price: priceBRL(6),
     imageSrc: "/cantina/sufresh.png",
     category: "bebidas",
   },
   {
     name: "Gatorade",
-    price: priceBRL(10),
+    price: priceBRL(12),
     imageSrc: "/Itens/gatorade.png",
     category: "bebidas",
   },
@@ -667,6 +667,12 @@ const cantinaBebidas: MenuItem[] = [
     name: "Água de Coco",
     price: priceBRL(6),
     imageSrc: "/cantina/agua-coco.png",
+    category: "bebidas",
+  },
+  {
+    name: "Jarra de Suco",
+    price: priceBRL(28),
+    imageSrc: "/cantina/suco-laranja.png",
     category: "bebidas",
   },
   {
@@ -695,14 +701,20 @@ const cantinaBebidas: MenuItem[] = [
   },
   {
     name: "Cerveja Lata",
-    price: priceBRL(8),
+    price: priceBRL(9),
     imageSrc: "/Itens/cerveja-lata.png",
     category: "bebidas",
   },
   {
     name: "Cerveja Original- Lata",
-    price: priceBRL(8),
+    price: priceBRL(9),
     imageSrc: "/Itens/cerveja-lata.png",
+    category: "bebidas",
+  },
+  {
+    name: "Cervejas Variadas",
+    price: priceBRL(10),
+    imageSrc: "/Itens/cerveja-long-neck.png",
     category: "bebidas",
   },
   {
@@ -713,19 +725,19 @@ const cantinaBebidas: MenuItem[] = [
   },
   {
     name: "Campari",
-    price: priceBRL(12),
+    price: priceBRL(15),
     imageSrc: "/cantina/campari.png",
     category: "bebidas",
   },
   {
     name: "Domecq",
-    price: priceBRL(10),
+    price: priceBRL(12),
     imageSrc: "/cantina/domecq.png",
     category: "bebidas",
   },
   {
     name: "Vodka Smirnoff",
-    price: priceBRL(12),
+    price: priceBRL(15),
     imageSrc: "/cantina/smirnoff.png",
     category: "bebidas",
   },
