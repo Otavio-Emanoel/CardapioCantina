@@ -38,7 +38,7 @@ const praiaBebidas: MenuItem[] = [
   },
   {
     name: "Caipirinha de vodka",
-    price: "R$ 30,00",
+    price: "R$ 35,00",
     imageSrc: "/Itens/caipirinha-vodka.webp",
     category: "bebidas",
     options: ["Morango", "Limão"],

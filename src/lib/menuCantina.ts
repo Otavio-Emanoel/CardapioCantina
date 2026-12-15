@@ -620,7 +620,7 @@ const cantinaBebidas: MenuItem[] = [
   {
     name: "Caipirinha de Vodka",
     description: "Acréscimo de R$ 3,00 para morango, maracujá ou abacaxi.",
-    price: priceBRL(30),
+    price: priceBRL(35),
     imageSrc: "/Itens/caipirinha-vodka.webp",
     category: "bebidas",
   },
