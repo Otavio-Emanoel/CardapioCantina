@@ -578,19 +578,37 @@ const cantinaOmeletes: MenuItem[] = [
 const cantinaSobremesas: MenuItem[] = [
   {
     name: "Doce de Abóbora",
-    price: priceBRL(8),
+    price: priceBRL(12),
     imageSrc: "/cantina/doce-abobora.png",
     category: "sobremesas",
   },
   {
+    name: "Smoothie Morango com Banana",
+    price: priceBRL(14),
+    imageSrc: "/cantina/milk-shake.png",
+    category: "sobremesas",
+  },
+  {
+    name: "Smoothie Manga com Maracujá",
+    price: priceBRL(18),
+    imageSrc: "/cantina/milk-shake.png",
+    category: "sobremesas",
+  },
+  {
+    name: "Smoothie Morango com Whey de Baunilha",
+    price: priceBRL(24),
+    imageSrc: "/cantina/milk-shake.png",
+    category: "sobremesas",
+  },
+  {
     name: "Torta Holandesa",
-    price: priceBRL(10),
+    price: priceBRL(12),
     imageSrc: "/cantina/torta-holandesa.png",
     category: "sobremesas",
   },
   {
     name: "Torta de Limão",
-    price: priceBRL(10),
+    price: priceBRL(12),
     imageSrc: "/cantina/torta-limao.png",
     category: "sobremesas",
   },
