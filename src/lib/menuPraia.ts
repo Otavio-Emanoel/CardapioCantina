@@ -94,7 +94,7 @@ const praiaPorcoes: MenuItem[] = [
   },
   {
     name: "Camarão",
-    price: "R$ 63,00",
+    price: "R$ 68,00",
     imageSrc: "/Itens/camarao.png",
     category: "porcoes",
   },
@@ -143,7 +143,7 @@ const praiaPorcoes: MenuItem[] = [
   },
   {
     name: "Isca de peixe",
-    price: "R$ 63,00",
+    price: "R$ 68,00",
     imageSrc: "/Itens/isca-de-peixe.png",
     category: "porcoes",
   },
