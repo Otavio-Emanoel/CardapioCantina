@@ -372,14 +372,12 @@ const cantinaPorcoes: MenuItem[] = [
   },
   {
     name: "Camarão",
-    description: "Meia porção: 60% do valor da porção inteira.",
     price: priceBRL(68),
     imageSrc: "/Itens/camarao.png",
     category: "porcoes",
   },
   {
     name: "Isca de Peixe",
-    description: "Meia porção: 60% do valor da porção inteira.",
     price: priceBRL(68),
     imageSrc: "/Itens/isca-de-peixe.png",
     category: "porcoes",
