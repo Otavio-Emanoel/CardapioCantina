@@ -647,7 +647,7 @@ const cantinaBebidas: MenuItem[] = [
   },
   {
     name: "Refrigerante",
-    price: priceBRL(8),
+    price: priceBRL(9),
     imageSrc: "/Itens/refrigerante.png",
     category: "bebidas",
   },

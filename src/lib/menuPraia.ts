@@ -45,7 +45,7 @@ const praiaBebidas: MenuItem[] = [
   },
   {
     name: "Gatorade",
-    price: "R$ 10,00",
+    price: "R$ 12,00",
     imageSrc: "/Itens/gatorade.png",
     category: "bebidas",
     options: ["Azul", "Vermelho"],
@@ -59,7 +59,7 @@ const praiaBebidas: MenuItem[] = [
   },
   {
     name: "Refrigerante",
-    price: "R$ 8,00",
+    price: "R$ 9,00",
     imageSrc: "/Itens/refrigerante.png",
     category: "bebidas",
     options: [
